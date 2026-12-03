@@ -1,4 +1,4 @@
-#Rock–Paper–Scissors
+#Rock–Paper–Scissors#
 
 A simple browser-based Rock–Paper–Scissors game, built as a code assessment by Andrew Pratama Anugerah.
 
